@@ -3,11 +3,11 @@ layout: home
 background: '/img/bg-index.jpg'
 ---
 
-I am an [ELLIS](https://ellis.eu/) PhD candidate at the University of Amsterdam working with [Wilker Aziz](https://wilkeraziz.github.io/), [Barbara Plank](https://bplank.github.io/) and [Raquel Fernández](https://staff.fnwi.uva.nl/r.fernandezrovira/). 
+I am an [ELLIS](https://ellis.eu/) PhD candidate at the University of Amsterdam working with [Wilker Aziz](https://wilkeraziz.github.io/), [Barbara Plank](https://bplank.github.io/) and [Raquel Fernández](https://staff.fnwi.uva.nl/r.fernandezrovira/). I work on the reliability of large language models through uncertainty representation, evaluation, and strategies such as clarification and abstention.
 
-I am interested in understanding how large language models represent uncertainty, and if we can disentangle uncertainty that arises from the data (e.g., underspecified, subjective or ambiguous language) from uncertainty related to a model (e.g., lack of knowledge or reasoning). Ultimately, I think that uncertainty should power better decision-making.
+I am part of the [Dialogue Modeling Group](https://dmg-illc.github.io/dmg/) in Amsterdam and [MaiNLP](https://mainlp.github.io/) at LMU in Munich. Previously, I interned at the [Allen Institute for AI](https://allenai.org/) in Seattle and at Infosys in Bangalore, and spent three years as an ML engineer at DPG Media building user-facing, scalable ML products that reach millions of daily users.
 
-I am part of the [Dialogue Modeling Group](https://dmg-illc.github.io/dmg/) in Amsterdam and [MaiNLP](https://mainlp.github.io/) at LMU in Munich. Previously, I interned at the [Allen Institute for Artificial Intelligence](https://allenai.org/) in Seattle and at Infosys in Bangalore, and spent 2.5 years as ML engineer at DPG Media working on large scale news recommendation.
+I also enjoy writing technical blogposts and open-source code, like [implementing a transformer from scratch](https://jorisbaan.nl/2022/03/25/implementing-a-transformer-from-scratch.html) and [building a virtual AI assistant on Azure from scratch](https://jorisbaan.nl/2025/01/14/ai-chat-app-from-scratch-part-1.html).
 
 
 ### News
