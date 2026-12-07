@@ -7,6 +7,7 @@ background: '/img/bg-index.jpg'
 
 ### Professional experience
 - *2023* Summer intern at the Allen Institute for AI (AI2) in Seattle.
+- *2022* Visiting researcher at the IT University of Copenhagen in [Barbara Plank](https://bplank.github.io/)'s NLP lab, working on evaluating calibration using human disagreements.
 - *2021 - present -* PhD Candidate at the University of Amsterdam.
 - *2019-2021 -* ML engineer and team lead at *DPG Media*. I worked on responsible news recommendation for major Dutch news titles such as de Volkskrant, het Parool, AD and nu.nl, reaching roughly 10 million users a day.
 - *2019 -* Research intern at *DPG Media* working on interpretability in transformers for abstractive summarization (master thesis).

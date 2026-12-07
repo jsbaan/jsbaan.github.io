@@ -6,7 +6,6 @@ baseurl:
 url:                https://jorisbaan.nl
 
 # Social Profiles
-twitter_username:   jsbaan
 github_username:    jsbaan
 facebook_username:
 instagram_username:
@@ -17,7 +16,6 @@ google_analytics:   G-L3SV71N3V6 # out your google-analytics code
 
 # SEO settings
 twitter:
-  username: jsbaan
   card: summary_large_image
 
 # Build settings
