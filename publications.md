@@ -6,8 +6,8 @@ background: '/img/bg-index.jpg'
 ---
 You can also find me on [Google Scholar](https://scholar.google.com/citations?user=wYjlvvwAAAAJ&hl=nl&oi=ao).
 
-[Clarify, Abstain or Answer? Strategising in Conversation with Belief-Augmented Generation](https://arxiv.org/abs/2605.25831)    
-***Joris Baan***, *Wilker Aziz, Barbara Plank, Raquel Fernández*. To appear at the 2026 International Natural Language Generation Conference (INLG).
+[Clarify, Abstain or Answer? Strategising in Conversation with Belief-Augmented Generation](https://aclanthology.org/2026.inlg-long.49/)    
+***Joris Baan***, *Wilker Aziz, Barbara Plank, Raquel Fernández*. In Proceedings of the 19th International Natural Language Generation Conference (INLG 2026).
 
 [Interpreting Predictive Probabilities: Model Confidence or Human Label Variation?](https://aclanthology.org/2024.eacl-short.24/)    
 ***Joris Baan***, *Raquel Fernández, Barbara Plank, Wilker Aziz*. In Proceedings of the 2024 Conference of the European Chapter of the Association for Computational Linguistics (EACL).

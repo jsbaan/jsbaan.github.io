@@ -11,7 +11,7 @@ I am part of the [Dialogue Modeling Group](https://dmg-illc.github.io/dmg/) in A
 
 
 ### News
-- **October 2026** - Our paper ["Clarify, Abstain or Answer? Strategising in Conversation with Belief-Augmented Generation"](https://arxiv.org/abs/2605.25831) is accepted at INLG 2026! We let LLMs reason over their own sampled responses to decide whether to answer, ask a clarifying question, or abstain. Check out the [code](https://github.com/jsbaan/belief-augmented-generation) and the [BAG Explorer](https://jorisbaan.nl/belief-augmented-generation/), an interactive demo to browse the sampled responses and chosen strategies.
+- **October 2026** - Our paper ["Clarify, Abstain or Answer? Strategising in Conversation with Belief-Augmented Generation"](https://aclanthology.org/2026.inlg-long.49/) is accepted at INLG 2026! We let LLMs reason over their own sampled responses to decide whether to answer, ask a clarifying question, or abstain. Check out the [code](https://github.com/jsbaan/belief-augmented-generation) and the [BAG Explorer](https://jorisbaan.nl/belief-augmented-generation/), an interactive demo to browse the sampled responses and chosen strategies.
 - **May 2026** - New preprint! ["Clarify, Abstain or Answer? Strategising in Conversation with Belief-Augmented Generation"](https://arxiv.org/abs/2605.25831)
 - **October 2025** - New blogpost: ["Can Coding Agents Help Write Scientific Code Responsibly?"](https://jorisbaan.nl/2025/10/17/can-coding-agents-help-write-scientific-code-responsibly.html)
 - **July 2025** - New blogpost: ["Thoughts on using AI for scientific research and software engineering"](https://jorisbaan.nl/2025/07/09/thoughts-on-using-AI-for-scientific-research-and-software-engineering.html)
